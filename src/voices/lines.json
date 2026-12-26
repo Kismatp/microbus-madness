@@ -1,0 +1,336 @@
+{
+ "start": [
+  {
+   "file": "start-1",
+   "who": "khalasi",
+   "mood": "call",
+   "text": "रत्नपार्क! रत्नपार्क! रत्नपार्क!"
+  },
+  {
+   "file": "start-2",
+   "who": "khalasi",
+   "mood": "call",
+   "text": "ल गुरुजी, जाऔँ! आज त्यसलाई देखाइदिऔँ!"
+  },
+  {
+   "file": "start-3",
+   "who": "khalasi",
+   "mood": "call",
+   "text": "रत्नपार्क, रत्नपार्क! सिट खाली छ, पूरै खाली छ!"
+  }
+ ],
+ "stop": [
+  {
+   "file": "stop-1",
+   "who": "khalasi",
+   "mood": "call",
+   "text": "आउनुस्, आउनुस्! पूरै खाली छ!"
+  },
+  {
+   "file": "stop-2",
+   "who": "khalasi",
+   "mood": "rush",
+   "text": "चढ्नुस्, चढ्नुस्! छिटो चढ्नुस्!"
+  },
+  {
+   "file": "stop-3",
+   "who": "auntie",
+   "mood": "doubt",
+   "text": "भाइ, यो गाडी जान्छ, कि जाँदैन?"
+  },
+  {
+   "file": "stop-4",
+   "who": "khalasi",
+   "mood": "rush",
+   "text": "त्यो गाडीमा नचढ्नुस्! त्यसको ब्रेक छैन!"
+  }
+ ],
+ "squeeze": [
+  {
+   "file": "squeeze-1",
+   "who": "khalasi",
+   "mood": "joke",
+   "text": "अलि भित्र सर्नुस् न! भित्र फुटबल खेल्न मिल्छ!"
+  },
+  {
+   "file": "squeeze-2",
+   "who": "khalasi",
+   "mood": "call",
+   "text": "कोच्चिनुस्, कोच्चिनुस्! अझै दश जना अटाउँछ!"
+  },
+  {
+   "file": "squeeze-3",
+   "who": "khalasi",
+   "mood": "joke",
+   "text": "दाइ, एउटा खुट्टा भए पनि राख्नुस्!"
+  },
+  {
+   "file": "squeeze-4",
+   "who": "auntie",
+   "mood": "angry",
+   "text": "मेरो खुट्टा कसले कुल्च्यो?"
+  }
+ ],
+ "go": [
+  {
+   "file": "go-1",
+   "who": "khalasi",
+   "mood": "rush",
+   "text": "ल गुरुजी! जाऔँ, जाऔँ!"
+  },
+  {
+   "file": "go-2",
+   "who": "khalasi",
+   "mood": "rush",
+   "text": "जाऔँ गुरुजी! ढोका पछि बन्द गरौँला!"
+  }
+ ],
+ "ahead": [
+  {
+   "file": "ahead-1",
+   "who": "khalasi",
+   "mood": "call",
+   "text": "बाई बाई दाइ! धुलो खानुस्!"
+  },
+  {
+   "file": "ahead-2",
+   "who": "boy",
+   "mood": "wow",
+   "text": "ओहो! उडायो, उडायो!"
+  },
+  {
+   "file": "ahead-3",
+   "who": "khalasi",
+   "mood": "joke",
+   "text": "ए दाइ! गाडी हो, कि ठेला?"
+  }
+ ],
+ "behind": [
+  {
+   "file": "behind-1",
+   "who": "khalasi",
+   "mood": "angry",
+   "text": "ए गुरुजी! त्यसले उछिन्यो!"
+  },
+  {
+   "file": "behind-2",
+   "who": "uncle",
+   "mood": "grumble",
+   "text": "गुरुजी, साइकलले पनि उछिन्छ अब!"
+  },
+  {
+   "file": "behind-3",
+   "who": "boy",
+   "mood": "panic",
+   "text": "दाइ, दाइ! ऊ गयो, गयो!"
+  }
+ ],
+ "police": [
+  {
+   "file": "police-1",
+   "who": "khalasi",
+   "mood": "panic",
+   "text": "मामा आयो, मामा! टाउको लुकाउनुस्!"
+  },
+  {
+   "file": "police-2",
+   "who": "khalasi",
+   "mood": "panic",
+   "text": "ए, झुक्नुस्! झुक्नुस्! पुलिस!"
+  }
+ ],
+ "fine": [
+  {
+   "file": "fine-1",
+   "who": "khalasi",
+   "mood": "cry",
+   "text": "लौ! आजको कमाइ, मामालाई!"
+  },
+  {
+   "file": "fine-2",
+   "who": "uncle",
+   "mood": "grumble",
+   "text": "मैले भनेको थिएँ नि, बिस्तारै!"
+  }
+ ],
+ "fall": [
+  {
+   "file": "fall-1",
+   "who": "man",
+   "mood": "panic",
+   "text": "ऐया! मेरो चप्पल!"
+  },
+  {
+   "file": "fall-2",
+   "who": "boy",
+   "mood": "panic",
+   "text": "ओ दाइ! म त झरेँ नि!"
+  },
+  {
+   "file": "fall-3",
+   "who": "uncle",
+   "mood": "angry",
+   "text": "ए! मेरो भाडा फिर्ता देऊ!"
+  }
+ ],
+ "grip": [
+  {
+   "file": "grip-1",
+   "who": "uncle",
+   "mood": "panic",
+   "text": "ए गुरुजी, बिस्तारै! घरमा बुढी छे!"
+  },
+  {
+   "file": "grip-2",
+   "who": "auntie",
+   "mood": "panic",
+   "text": "बिस्तारै भाइ! ज्यान एउटै छ!"
+  },
+  {
+   "file": "grip-3",
+   "who": "boy",
+   "mood": "panic",
+   "text": "दाइ, दाइ! मेरो हात चिप्लियो!"
+  }
+ ],
+ "pothole": [
+  {
+   "file": "pothole-1",
+   "who": "uncle",
+   "mood": "cry",
+   "text": "ऐया! मेरो कम्मर!"
+  },
+  {
+   "file": "pothole-2",
+   "who": "auntie",
+   "mood": "angry",
+   "text": "यो बाटो हो, कि पोखरी?"
+  }
+ ],
+ "crash": [
+  {
+   "file": "crash-1",
+   "who": "uncle",
+   "mood": "angry",
+   "text": "गुरुजी! लाइसेन्स किनेको हो, कि क्या हो?"
+  },
+  {
+   "file": "crash-2",
+   "who": "auntie",
+   "mood": "angry",
+   "text": "आँखा कता छ, गुरुजी?"
+  },
+  {
+   "file": "crash-3",
+   "who": "man",
+   "mood": "angry",
+   "text": "ए! कस्तो गाडी चलाएको?"
+  }
+ ],
+ "cow": [
+  {
+   "file": "cow-1",
+   "who": "khalasi",
+   "mood": "panic",
+   "text": "गाई हो, गाई! अब जेल परिन्छ!"
+  }
+ ],
+ "moo": [
+  {
+   "file": "moo-1",
+   "who": "khalasi",
+   "mood": "joke",
+   "text": "गाई माता! अलि साइड दिनुस् न!"
+  },
+  {
+   "file": "moo-2",
+   "who": "man",
+   "mood": "grumble",
+   "text": "गाईलाई हतार छैन, गुरुजी!"
+  }
+ ],
+ "paid": [
+  {
+   "file": "paid-1",
+   "who": "khalasi",
+   "mood": "rush",
+   "text": "खुल्ला पैसा दिनुस् है!"
+  },
+  {
+   "file": "paid-2",
+   "who": "khalasi",
+   "mood": "doubt",
+   "text": "विद्यार्थी हो? खोइ त कार्ड?"
+  }
+ ],
+ "close": [
+  {
+   "file": "close-1",
+   "who": "boy",
+   "mood": "wow",
+   "text": "ओहो! झन्डै!"
+  },
+  {
+   "file": "close-2",
+   "who": "man",
+   "mood": "wow",
+   "text": "बाफ रे बाफ!"
+  }
+ ],
+ "chat": [
+  {
+   "file": "chat-1",
+   "who": "khalasi",
+   "mood": "call",
+   "text": "पछाडि सर्नुस्, पछाडि!"
+  },
+  {
+   "file": "chat-2",
+   "who": "auntie",
+   "mood": "joke",
+   "text": "भाइ, मेरो बाख्रा छत मै छ है!"
+  },
+  {
+   "file": "chat-3",
+   "who": "uncle",
+   "mood": "grumble",
+   "text": "हाम्रो पालामा त, यो बाटो नै थिएन!"
+  }
+ ],
+ "late": [
+  {
+   "file": "late-1",
+   "who": "man",
+   "mood": "cry",
+   "text": "ढिलो भयो! आज हाकिमले मार्छ!"
+  }
+ ],
+ "win": [
+  {
+   "file": "win-1",
+   "who": "khalasi",
+   "mood": "call",
+   "text": "जितियो! जितियो! रत्नपार्कको राजा हामी!"
+  },
+  {
+   "file": "win-2",
+   "who": "boy",
+   "mood": "wow",
+   "text": "ओहो! गुरुजी त, रकेट हो रकेट!"
+  }
+ ],
+ "lose": [
+  {
+   "file": "lose-1",
+   "who": "khalasi",
+   "mood": "cry",
+   "text": "हारियो गुरुजी! अब गाडी बेचौँ!"
+  },
+  {
+   "file": "lose-2",
+   "who": "uncle",
+   "mood": "grumble",
+   "text": "हिँडेर आएको भए, पहिला पुगिन्थ्यो!"
+  }
+ ]
+}

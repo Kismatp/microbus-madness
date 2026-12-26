@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b4f54" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="description" content="Drive a Kathmandu microbus from Kalanki to Ratnapark. Beat your rival to the passengers, dodge the cows, and do not lose anyone off the door." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚐</text></svg>" />
+    <title>Microbus Madness</title>
+  </head>
+  <body data-screen="loading">
+    <canvas id="stage" aria-label="A microbus on a Kathmandu street"></canvas>
+
+    <div class="hud">
+      <div class="top">
+        <div class="clock"><strong id="time">2:05</strong><strong id="money">रू0</strong><strong id="place">1st</strong></div>
+        <div class="trip">
+          <div class="route" aria-hidden="true">
+            <span>कलंकी</span>
+            <div class="line"><div id="stops"></div><b id="him"></b><b id="marker"></b></div>
+            <span>रत्नपार्क</span>
+          </div>
+          <div id="seats" aria-hidden="true"></div>
+          <div id="grip"><span>Grip</span><div><b id="grip-bar"></b></div></div>
+          <p id="tip" role="status"></p>
+        </div>
+        <div class="tools">
+          <button id="mute" aria-pressed="false" aria-label="Turn sound off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" /><path class="waves" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" /><path class="cross" d="M16.5 9.5l5 5M21.5 9.5l-5 5" /></svg></button>
+          <button id="pause" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3v14H7zM14 5h3v14h-3z" /></svg></button>
+        </div>
+      </div>
+      <button id="horn" aria-label="Horn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l9 5V5L7 10zM19 9.5v5" /></svg></button>
+      <button id="brake">Brake</button>
+      <p id="shout" lang="ne"></p>
+      <div id="pops" aria-hidden="true"></div>
+    </div>
+
+    <main class="menu">
+      <h1><span>Microbus</span> <span>Madness</span></h1>
+      <p>Race a rival driver to Ratnapark and grab the passengers before he does. Seats for twelve, and six more can hang off the door if you drive gently.</p>
+      <p class="versus"><b id="m-rival" lang="ne"></b> <span id="m-count"></span></p>
+      <div class="actions"><button class="go" id="start">Race</button><button class="plain" id="voices">Use your own voice</button></div>
+      <dl class="keys">
+        <div><dt><kbd>←</kbd><kbd>→</kbd></dt><dd>Steer</dd></div>
+        <div><dt><kbd>↓</kbd></dt><dd>Hold to brake</dd></div>
+        <div><dt><kbd>Space</kbd></dt><dd>Horn</dd></div>
+      </dl>
+      <p class="touch">Drag on the road to steer. Hold Brake at the stops.</p>
+    </main>
+
+    <section class="card" id="paused" aria-label="Paused">
+      <h2>Paused</h2>
+      <button class="go" id="resume">Keep driving</button>
+      <button class="plain" id="restart">Start again</button>
+    </section>
+
+    <section class="card" id="over" aria-label="Result">
+      <h2 id="r-title"></h2>
+      <p class="total" id="r-money"></p>
+      <p id="r-best"></p>
+      <div id="ladder" lang="ne" aria-label="Rivals"></div>
+      <dl>
+        <div><dt>Passengers carried</dt><dd id="r-carried"></dd></div>
+        <div><dt>Fell off the door</dt><dd id="r-fallen"></dd></div>
+        <div><dt>For winning</dt><dd id="r-win"></dd></div>
+        <div><dt>Early bonus</dt><dd id="r-bonus"></dd></div>
+      </dl>
+      <button class="go" id="again">Drive again</button>
+    </section>
+    <section class="card" id="recorder" aria-label="Use your own voice">
+      <h2>Use your own voice</h2>
+      <p id="rec-note" role="status"></p>
+      <ul></ul>
+      <button class="go" id="rec-done">Done</button>
+    </section>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
